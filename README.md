@@ -1,2 +1,1 @@
-# GitHubCloneProject
-ALX_FEDev week 2 GitHub repo cloning exercise
+This is the description of my repo
